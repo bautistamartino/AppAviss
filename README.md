@@ -1,8 +1,8 @@
 # Aviss
 
-App Android (tablet) para veterinarios que hacen tacto reproductivo en tambos. Funciona sin conexión: importa un Excel de Dairy Comp, trabaja con el bastón RFID Tru-Test XRS2 sobre SQLite y exporta un Excel para volver a Dairy Comp.
+App Android (tablet) para veterinarios que hacen tacto reproductivo en tambos. Funciona sin conexión: importa un archivo Excel o CSV con los datos de los animales, lee la caravana electrónica con el bastón RFID Tru-Test XRS2, registra eventos sobre SQLite y exporta un archivo con los datos nuevos.
 
-Estado: en diseño. Ver [MEMORY.md](MEMORY.md) y [docs/plan.md](docs/plan.md).
+Estado: En prueba de campo. Ver [MEMORY.md](MEMORY.md) y [docs/plan.md](docs/plan.md).
 
 - [Requerimientos](docs/requerimientos.md)
 - [Arquitectura](docs/arquitectura.md)
